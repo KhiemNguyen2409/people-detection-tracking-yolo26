@@ -1,0 +1,11 @@
+# Cai PyTorch ban CUDA phu hop GPU truoc, vd (CUDA 12.8):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# roi: pip install -r requirements.txt
+ultralytics==8.4.201
+opencv-python>=4.10
+numpy>=1.26
+lap>=0.5.12          # bai toan gan cap (ByteTrack / BoT-SORT, mot_metrics)
+pyyaml>=6.0
+matplotlib>=3.8      # notebook demo
+pillow>=10.0         # notebook demo (GIF)
+ipykernel>=6.29      # chay notebook demo trong VS Code / Jupyter

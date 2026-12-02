@@ -1,0 +1,74 @@
+{
+  "PETS09-S2L1": {
+    "line": [
+      0.3,
+      0.3,
+      0.3,
+      0.75
+    ],
+    "note": "Vach doc cat doan duong ben trai. A tren, B duoi -> in = phai sang trai, out = trai sang phai. GT: in=9, out=6, total=15 (19 ID)."
+  },
+  "MOT17-02": {
+    "line": [
+      0.5,
+      0.5,
+      0.5,
+      1.0
+    ],
+    "note": "Quang truong, camera ngang tam mat. Vach doc giua anh, nua duoi. in = phai sang trai. GT: in=2, out=12, total=14 (62 ID)."
+  },
+  "MOT17-04": {
+    "line": [
+      0.0,
+      0.5,
+      1.0,
+      0.5
+    ],
+    "note": "Pho di bo nhin tu tren cao, dong nguoi. Vach ngang giua anh. in = tren xuong duoi. GT: in=10, out=9, total=19 (83 ID)."
+  },
+  "pexels-shopping": {
+    "line": [
+      0.33,
+      0.55,
+      0.73,
+      0.55
+    ],
+    "note": "Trung tam thuong mai nhin tu tren xuong. Vach ngang qua dai gach gai o loi ra thang cuon. in = tren xuong duoi (roi thang cuon), out = duoi len tren (di vao thang cuon). GT (CVAT da sua): in=5, out=4, total=9 (23 ID)."
+  },
+  "MOT17-09": {
+    "line": [
+      0.5,
+      0.6,
+      0.5,
+      1.0
+    ],
+    "note": "Via he truoc cua hang, camera thap. Vach doc giua anh, phan mat dat. in = phai sang trai. GT: in=1, out=10, total=11 (26 ID)."
+  },
+  "Bach_Khoa_1": {
+    "line": [
+      0.7,
+      0.4,
+      0.7,
+      0.85
+    ],
+    "note": "Khuon vien BK nhin tu tren cao, duong noi bo. Vach doc x=0.7 cat long duong. GT: in=2, out=4, total=6 (20 ID)."
+  },
+  "Bach_Khoa_4": {
+    "line": [
+      0.6,
+      0.0,
+      0.6,
+      0.45
+    ],
+    "note": "Duong noi bo nhin xa, nguoi nho, dong nguoi tot nghiep. Vach doc x=0.6, nua tren anh. GT: in=24, out=0, total=24 (56 ID)."
+  },
+  "Bach_Khoa_5": {
+    "line": [
+      0.4,
+      0.0,
+      0.4,
+      1.0
+    ],
+    "note": "San truoc toa nha, nhom tot nghiep dung chup anh (ben phai vach, khong cat vach). Vach doc x=0.4 toan chieu cao. GT: in=8, out=10, total=18 (54 ID)."
+  }
+}

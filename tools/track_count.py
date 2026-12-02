@@ -52,7 +52,7 @@ def main():
     rows, size, n_frames = [], None, 0
     results = model.track(args.source, stream=True, persist=True, tracker=f"{args.tracker}.yaml",
                           classes=[0] if coco else None, conf=args.conf, imgsz=args.imgsz,
-                          device=args.device, verbose=False)
+                          device=args.device, quantize=16, verbose=False)
     for fr, r in enumerate(results, start=1):
         size, n_frames = r.orig_shape, fr  # orig_shape = (H, W)
         b = r.boxes
